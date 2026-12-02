@@ -48,9 +48,9 @@ Show that $$f(x)$$ is NOT Riemann integrable on $$[0,1]$$.
 
  - (b) Let $$B = \{\frac{1}{n}: n\in\mathbb N\}$$ and define
 
-$$g(x) = \left\lbrace\begin{array}{cc}0 & x\in\mathbb B\\ 1 & x\notin\mathbb Q\end{array}\right.$$
+$$g(x) = \left\lbrace\begin{array}{cc}0 & x\in\mathbb B\\ 1 & x\notin\mathbb B\end{array}\right.$$
 
-Show that $$f(x)$$ is Riemann integrable on $$[a,b]$$.
+Show that $$g(x)$$ is Riemann integrable on $$[a,b]$$.
 
 * Problem 4: **Upper Stieltjes integrals**.
 
