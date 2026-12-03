@@ -40,7 +40,9 @@ Consider the partition
 
 $$P_\epsilon = \{a,c-\delta, c, b\}$$
 
-### Problem 2: **Simultaneous discontinuities**. Prove that if $$a < c < b$$ and both $$f:\mathbb R\rightarrow\mathbb R$$ and $$u:\mathbb R\rightarrow\mathbb R$$ have jump discontinuities at $$x=c$$, then $$f$$ is NOT integrable with respect to $u$ on $$[a,b]$$.
+### Problem 2: **Simultaneous discontinuities**. 
+
+Prove that if $$a < c < b$$ and both $$f:\mathbb R\rightarrow\mathbb R$$ and $$u:\mathbb R\rightarrow\mathbb R$$ have jump discontinuities at $$x=c$$, then $$f$$ is NOT integrable with respect to $u$ on $$[a,b]$$.
 
 **Hint:** 
 
@@ -61,7 +63,9 @@ and evaluate
 $$S(P,f,\alpha,\{x_k\})
 
 
-### Problem 3: **Infinitely many discontinuities**. It's possible for a function with countably infinitely many discontinuities to be Riemann integrable or not Riemann integrable.
+### Problem 3: **Infinitely many discontinuities**.
+
+It's possible for a function with countably infinitely many discontinuities to be Riemann integrable or not Riemann integrable.
 
  - (a) Let
 
