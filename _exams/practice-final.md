@@ -33,8 +33,19 @@ x+1 & 1/2 \leq x \leq 1\\
 \end{array}\right.$$
 
 Show that $$f$$ is integrable with respect to $$\alpha$$ on $$[0,1]$$ and calculate the Riemann-Stieltjes integral $$\int_0^1fd\alpha.$$
-Carefully justify all steps.
+Carefully justify all steps.  Do NOT use the Fundamental Theorem of Calculus.
 
+**Hint:**  You can rewrite $$\alpha(x) = x + u(x)$$ where here
+
+$$u(x) = 
+\left\lbrace\begin{array}{cc}
+-1 & 0 \leq x < 1/2\\
+1 & 1/2 \leq x \leq 1\\
+\end{array}\right.$$
+
+Then by linearity 
+
+$$\int_0^1 fd\alpha = \int_0^1 f dx + \int_0^1 f du$$.
 
 ## Problem 4
 
@@ -65,12 +76,39 @@ f'(c), & x = c\\
 \end{array}\right.$$
 
 Show that $$g$$ is differentiable at $$x=c$$ and that $$g'(c) = \frac{1}{2}f''(c)$$.
+Do not use any theorems not covered in class.
 
 ## Problem 7
 
 * (a) State the Mean Value Theorem
 * (b) State the Intermediate Value Theorem
 * (c) Prove that the polynomial $$x^{2023} + x^{15} + 3x^5 + 2x - 6$$ has exactly one real root, and that this root must lie in the interval $$(0,1)$$.
+
+
+## Problem 8
+
+For each of the following series, determine whether it converges absolutely, converges conditionally, or diverges. Carefully justify your answers, stating which convergence tests you are using and verifying their hypotheses.
+
+* (a) $$\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^n}{\sqrt{n}+1}$$
+
+* (b) $$\displaystyle\sum_{n=1}^{\infty}\frac{n^3}{2^n}$$
+
+* (c) $$\displaystyle\sum_{n=1}^{\infty}\frac{1}{n+\sqrt{n}}$$
+
+* (d) $$\displaystyle\sum_{n=1}^{\infty}\left(\frac{3n+1}{4n+2}\right)^n$$
+
+
+## Problem 9
+
+Let $$(S,d_S)$$ and $$(T,d_T)$$ be metric spaces.
+
+* (a) Write down the definition of a function $$f:S\rightarrow T$$ being uniformly continuous.
+
+* (b) Prove that if $$S$$ is compact and $$f:S\rightarrow T$$ is continuous, then $$f$$ is uniformly continuous.
+
+* (c) Give an example of a continuous function $$f:\mathbb{R}\rightarrow\mathbb{R}$$ which is not uniformly continuous. Carefully prove that your example is not uniformly continuous.
+
+* (d) Prove that the function $$f:[0,\infty)\rightarrow[0,\infty)$$ defined by $$f(x)=\sqrt{x}$$ is uniformly continuous, even though its domain is not compact.
 
 
 
