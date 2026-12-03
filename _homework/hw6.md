@@ -34,8 +34,31 @@ Prove that if $$f: \mathbb R\rightarrow\mathbb R$$ is continuous at $$x = c$$, t
 
 $$\int_{a}^{b} f(x) du = (q-p)f(c).$$
 
+**Hint:** 
+
+Consider the partition
+
+$$P_\epsilon = \{a,c-\delta, c, b\}$$
 
 ### Problem 2: **Simultaneous discontinuities**. Prove that if $$a < c < b$$ and both $$f:\mathbb R\rightarrow\mathbb R$$ and $$u:\mathbb R\rightarrow\mathbb R$$ have jump discontinuities at $$x=c$$, then $$f$$ is NOT integrable with respect to $u$ on $$[a,b]$$.
+
+**Hint:** 
+
+Assume $$f$$ is Riemann integrable and choose a partition $$P_epsilon$$ such that any refinement $$P$$ of $$P_epsilon$$ satisfies
+
+$$\lvert S(P,f,\alpha,\{t_k\})-\int_a^b fd\alpha\rvert < \epsilon.$$
+
+Now, for $$\delta$$ small enough, you can without loss of generality assume
+
+$$P_\epsilon = \{x_0 = a, x_1, x_2,\dots, x_k = c, x_{k+1} = c+\delta, \dots, x_n = b\}$$
+
+and then consider the refinement
+
+$$P = P_\epsilon \cup \{\delta/2\} = \{x_0' = a, x_1'=x_1,\dots, x_k'=x_k, x_{k+1}'=c+\delta/2, x_{k+2}' = x_{k+1}, \dots, x_{n+1}=x_n\}.$$
+
+and evaluate
+
+$$S(P,f,\alpha,\{x_k\})
 
 
 ### Problem 3: **Infinitely many discontinuities**. It's possible for a function with countably infinitely many discontinuities to be Riemann integrable or not Riemann integrable.
@@ -50,7 +73,20 @@ Show that $$f(x)$$ is NOT Riemann integrable on $$[0,1]$$.
 
 $$g(x) = \left\lbrace\begin{array}{cc}0 & x\in\mathbb B\\ 1 & x\notin\mathbb B\end{array}\right.$$
 
-Show that $$g(x)$$ is Riemann integrable on $$[a,b]$$.
+Show that $$g(x)$$ is Riemann integrable on $$[0,1]$$.
+
+**Hint:**  We basically did (a) in class.  For (b), choose a partition like
+
+$$P_\epsilon = \{x_0=0, x_1^-, x_1, x_1^+, x_2^-, x_2, x_2^+, \dots, x_{n-1}^-, x_{n-1}, x_{n-1}^+, x_n = 1\}$$
+
+where here $$x_k = \frac{k}{n}$$ and
+
+$$x_k^- = \frac{k}{n} - \frac{\epsilon}{2^{n+1}}\quad\text{and}\quad x_k^+ = \frac{k}{n} + \frac{\epsilon}{2^{n+1}}$$ 
+
+so that
+
+$$x_{k}^+ - x_k^- = \frac{\epsilon}{2^n}$$
+
 
 ### Problem 4: **Upper Stieltjes integrals**.
 
@@ -66,13 +102,16 @@ $$\overline{\int_a^b} fd\alpha  = \overline{\int_a^c} fd\alpha + \overline{\int_
 
 $$\overline{\int_a^b} (f + g) d\alpha  \leq \overline{\int_a^b} fd\alpha + \overline{\int_a^b} gd\alpha$$
 
+**Hint:**  Use your definitions and properties of suprema!  For extra practice, try to work out similar identities for lower Stieltjes integrals.
+
 ### Problem 5: **Comparison Theorem**.
 
 Suppose that $$f$$ and $$g$$ are Riemann integrable with respect to $$\alpha$$ on $$[a,b]$$ and $$f(x)\leq g(x)$$ for all $$x\in[a,b]$$.  
-
  - (a) Prove that if $$\alpha(x)$$ is strictly increasing on $$[a,b]$$ then
 
 $$\int_a^b f d\alpha \leq \int_a^b g d\alpha.$$
 
  - (b) Give an example, showing that the statement can be false if $$\alpha$$ is not increasing.
+
+
 
