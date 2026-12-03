@@ -23,7 +23,7 @@ You will be graded based on *completion* of all of the assigned problems, along 
 
 ## Problems
 
-* Problem 1: **Integrating against a step function**.
+### Problem 1: **Integrating against a step function**.
 
 Let $$p,q\in\mathbb R$$ and
 
@@ -35,10 +35,10 @@ Prove that if $$f: \mathbb R\rightarrow\mathbb R$$ is continuous at $$x = c$$, t
 $$\int_{a}^{b} f(x) du = (q-p)f(c).$$
 
 
-* Problem 2: **Simultaneous discontinuities**. Prove that if $$a < c < b$$ and both $$f:\mathbb R\rightarrow\mathbb R$$ and $$u:\mathbb R\rightarrow\mathbb R$$ have jump discontinuities at $$x=c$$, then $$f$$ is NOT integrable with respect to $u$ on $$[a,b]$$.
+### Problem 2: **Simultaneous discontinuities**. Prove that if $$a < c < b$$ and both $$f:\mathbb R\rightarrow\mathbb R$$ and $$u:\mathbb R\rightarrow\mathbb R$$ have jump discontinuities at $$x=c$$, then $$f$$ is NOT integrable with respect to $u$ on $$[a,b]$$.
 
 
-* Problem 3: **Infinitely many discontinuities**. It's possible for a function with countably infinitely many discontinuities to be Riemann integrable or not Riemann integrable.
+### Problem 3: **Infinitely many discontinuities**. It's possible for a function with countably infinitely many discontinuities to be Riemann integrable or not Riemann integrable.
 
  - (a) Let
 
@@ -52,7 +52,7 @@ $$g(x) = \left\lbrace\begin{array}{cc}0 & x\in\mathbb B\\ 1 & x\notin\mathbb B\e
 
 Show that $$g(x)$$ is Riemann integrable on $$[a,b]$$.
 
-* Problem 4: **Upper Stieltjes integrals**.
+### Problem 4: **Upper Stieltjes integrals**.
 
 Let $$f,g: [a,b]\rightarrow\mathbb R$$ be bounded and $$\alpha: [a,b]\rightarrow \mathbb R$$ be strictly increasing.
 
@@ -66,7 +66,7 @@ $$\overline{\int_a^b} fd\alpha  = \overline{\int_a^c} fd\alpha + \overline{\int_
 
 $$\overline{\int_a^b} (f + g) d\alpha  \leq \overline{\int_a^b} fd\alpha + \overline{\int_a^b} gd\alpha$$
 
-* Problem 5: **Comparison Theorem**.
+### Problem 5: **Comparison Theorem**.
 
 Suppose that $$f$$ and $$g$$ are Riemann integrable with respect to $$\alpha$$ on $$[a,b]$$ and $$f(x)\leq g(x)$$ for all $$x\in[a,b]$$.  
 
